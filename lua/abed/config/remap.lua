@@ -2,6 +2,4 @@
 vim.g.mapleader = " "
 
 -- short cut for the explore command, in my case <leader>pv
-vim.keymap.set("n","<leader>pv",vim.cmd.Ex)
-
-
+vim.keymap.set("n","<leader>pv",vim.cmd.Ex, {desc = "Explore"})
